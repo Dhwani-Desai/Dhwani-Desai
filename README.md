@@ -82,7 +82,6 @@ The project includes nine structured Jupyter notebooks, research visualisations,
 ### DataCamp
 
 - Supervised Learning with scikit-learn
-- Preprocessing for Machine Learning in Python
 - Prompt Engineering with the OpenAI API
 - Introduction to Python for Developers
 - Working with the OpenAI API
